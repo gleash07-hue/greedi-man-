@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greedi the Cat Meme Coin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Neue', cursive;
+      background: linear-gradient(135deg, #ff8a00, #e52e71);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    h1 {
+      font-size: 4em;
+      margin-top: 50px;
+      text-shadow: 2px 2px #000;
+    }
+    p {
+      font-size: 1.5em;
+      margin: 20px 0 50px 0;
+    }
+    .hero-cat {
+      width: 300px;
+      animation: bounce 2s infinite;
+    }
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+      40% { transform: translateY(-30px); }
+      60% { transform: translateY(-15px); }
+    }
+    .coin {
+      width: 50px;
+      position: absolute;
+      animation: float 5s infinite linear;
+    }
+    @keyframes float {
+      0% { transform: translateY(0) translateX(0); }
+      50% { transform: translateY(-200px) translateX(100px); }
+      100% { transform: translateY(0) translateX(0); }
+    }
+    .button {
+      display: inline-block;
+      margin: 15px;
+      padding: 15px 30px;
+      font-size: 1.5em;
+      font-weight: bold;
+      color: #fff;
+      background: #ffea00;
+      border-radius: 15px;
+      text-decoration: none;
+      box-shadow: 0 5px #e5c200;
+      transition: 0.2s;
+    }
+    .button:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px #e5c200;
+      background: #ffd700;
+      color: #000;
+    }
+    .coins-container {
+      position: relative;
+      height: 300px;
+      overflow: visible;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Greedi the Cat</h1>
+  <p>The memecoin your cat would HODL!</p>
+
+  <img src="https://i.imgur.com/6Z1l1Oj.png" alt="Greedi the Cat" class="hero-cat">
+
+  <div class="coins-container">
+    <img src="https://i.imgur.com/xJg8LrO.png" class="coin" style="left: 10%;">
+    <img src="https://i.imgur.com/xJg8LrO.png" class="coin" style="left: 50%; animation-delay: 1s;">
+    <img src="https://i.imgur.com/xJg8LrO.png" class="coin" style="left: 80%; animation-delay: 2s;">
+  </div>
+
+  <a href="#" class="button">Buy Greedi!</a>
+  <a href="#" class="button">See the Meme</a>
+
+</body>
+</html>
